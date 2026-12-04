@@ -1,49 +1,33 @@
 !
 ! Title: Personal Blocklist
 ! Description: Open-Source ad blocker for personal use
-! Last Modified: 2024-11-5 15:44
+! Last Modified: 2026-12-4 11:29
 !
 
 #[google]
 ||google-analytics.com^
 ||play.google.com^
-||https://www.googleadservices.com/*
+||googleadservices.com^
 ||lh3.googleusercontent.com^
-||https://googleads.g.doubleclick.net^
-||https://rr2---sn-32o-bg9e.googlevideo.com^
-||https://region1.google-analytics.com^
-||https://ade.googlesyndication.com/*
-||googlevideo.com/videoplayback?*ctier=L*
-||www.google.com/pagead/^
+||googleads.g.doubleclick.net^
+||region1.google-analytics.com^
+||ade.googlesyndication.com^
 
 #[youtube]
-||youtube.com/api/stats/ads?*
-||youtube.com/get_video_info?*adformat=*
-||youtube.com//yva_videoad
-||youtube.com/get_midroll_info?*
 ||encrypted-tbn1.gstatic.com^
 
 
 #[Facebook.com]
-||https://l.facebook.com/l.php?u=https
 
-
+#[common]
 ||winatp-gw-weu.microsoft.com^
 ||optimizationguide-pa.googleapis.com^
 ||europe.smartscreen.microsoft.com^
-||https://www.gstatic.com^
-||https://i.ytimg.com/^
-||https://yt3.ggpht.com/^
-||https://tpc.googlesyndication.com
-||https://encrypted-tbn2.gstatic.com/^
-||https://encrypted-tbn0.gstatic.com/^
+||tpc.googlesyndication.com^
 
-||https://static.xx.fbcdn.net/*^
-
-||https://ib.adnxs.com/*
-||https://advertising-cdn*
+||ib.adnxs.com^
 ||nym1-ib.adnxs-simple.com^
-||https://ads.pexi.nl^
+||ads.pexi.nl^
 
 # [nu.nl]
 ||advertising-cdn.dpgmedia.cloud^
