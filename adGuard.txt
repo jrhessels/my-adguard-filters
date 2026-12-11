@@ -24,6 +24,7 @@
 ||optimizationguide-pa.googleapis.com^
 ||europe.smartscreen.microsoft.com^
 ||tpc.googlesyndication.com^
+||media.adrcdn.com^
 
 ||ib.adnxs.com^
 ||nym1-ib.adnxs-simple.com^
