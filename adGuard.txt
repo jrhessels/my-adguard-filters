@@ -34,3 +34,8 @@
 
 #[allow list]
 @@||msmetrics.ws.sonos.com^
+@@||dumpert.nl
+@@||androidtvchannels-pa.googleapis.com^$client='192.168.2.51'
+@@||mag.4k-beast.top^$client='192.168.2.51'
+@@||mag.4k-beast.top^$important
+@@||mag.diamondtv.top^$important
